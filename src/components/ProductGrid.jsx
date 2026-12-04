@@ -3,9 +3,11 @@ import ProductCard from "./ProductCard"
 export default function ProductGrid({
   products,
   quantities,
+  favorites,
   onIncrement,
   onDecrement,
   onRemove,
+  onToggleFavorite,
 }) {
   return (
     <section
@@ -39,9 +41,11 @@ export default function ProductGrid({
             key={product.id}
             product={product}
             quantity={quantities[product.id] ?? 0}
+            favorite={favorites[product.id]}
             onIncrement={onIncrement}
             onDecrement={onDecrement}
             onRemove={onRemove}
+            onToggleFavorite={onToggleFavorite}
           />
         ))}
         <aside className="collection-message">

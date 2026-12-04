@@ -13,18 +13,18 @@ import useProductsViewModel from "./viewmodels/useProductsViewModel"
 const benefits = [
   [
     "[ + ]",
-    "Power-Up Instantâneo",
-    "Sua barra de energia renovada a cada gole. A fórmula ideal para encarar qualquer rota com foco e determinação.",
+    "Benefício do produto",
+    "Uma edição colecionável com identidade visual inspirada nas sete almas.",
   ],
   [
     "[ + ]",
-    "Sete Almas, Sete Sabores",
-    "Uma coleção única inspirada nas virtudes do Underground. Encontre a essência e o sabor que melhor combinam com você.",
+    "Diferencial da coleção",
+    "Sete personalidades, cores e sabores sugeridos para encontrar o seu match.",
   ],
   [
     "[ + ]",
-    "Experiência Colecionável",
-    "Do primeiro SELECT ao último SAVE, cada lata pixel-art foi criada para ser um item lendário no seu setup.",
+    "Detalhe da experiência",
+    "Do primeiro select ao último gole, cada lata carrega uma história própria.",
   ],
 ]
 
@@ -109,7 +109,8 @@ function SectionLabel({ children }) {
 }
 
 export default function App() {
-  const { scrollToSection } = useProductsViewModel()
+  const { favorites, scrollToSection, toggleFavorite } =
+    useProductsViewModel(products)
   const {
     cartItems,
     cartCount,
@@ -152,9 +153,11 @@ export default function App() {
         <ProductGrid
           products={products}
           quantities={quantities}
+          favorites={favorites}
           onIncrement={incrementItem}
           onDecrement={decrementItem}
           onRemove={removeItem}
+          onToggleFavorite={toggleFavorite}
         />
 
         <section

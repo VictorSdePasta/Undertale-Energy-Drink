@@ -65,8 +65,19 @@ h2 { margin: 16px 0 0; color: #f6f4ef; font-size: clamp(38px, 3.4vw, 48px); line
 .product-info { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
 .personality { display: flex; align-items: center; gap: 8px; color: var(--soul-color); font-size: 10px; }
 .personality img { width: 12px; height: 12px; }
+.product-heading { min-height: 58px; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.product-heading > div:first-child { min-width: 0; }
 .product-info h3 { margin: 0 0 4px; font-family: "Pixelify Sans:SemiBold"; font-size: 26px; font-weight: 600; }
 .product-info p { margin: 0; color: #c0bfbd; font-size: 13px; }
+.favorite-control { width: 112px; flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.favorite-button { width: 26px; height: 26px; padding: 3px; border: 0; background: transparent; color: #c0bfbd; cursor: pointer; transition: color .2s, filter .2s, transform .2s; }
+.favorite-button:hover { color: #fff; transform: translateY(-1px); }
+.favorite-button:focus-visible { outline: 1px solid var(--soul-color); outline-offset: 2px; }
+.favorite-button svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.favorite-button path { fill: transparent; stroke: currentColor; stroke-width: 1.35; stroke-linejoin: round; transition: fill .2s, stroke .2s; }
+.favorite-button.is-liked { color: var(--soul-color); filter: drop-shadow(0 0 5px color-mix(in srgb, var(--soul-color) 65%, transparent)); }
+.favorite-button.is-liked path { fill: currentColor; stroke: currentColor; }
+.favorite-count { color: #8a8987; font-family: "IBM Plex Mono:Regular"; font-size: 8px; line-height: 1.35; text-align: right; }
 .price { display: flex; align-items: baseline; gap: 8px; }
 .price strong { font-family: "Inter:Semi Bold"; font-size: 24px; }
 .price small { color: #8a8987; font-size: 11px; }

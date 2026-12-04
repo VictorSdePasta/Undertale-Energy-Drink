@@ -1,0 +1,295 @@
+- generic [ref=f5e3]:
+  - banner [ref=f5e4]:
+    - button [ref=f5e5] [cursor=pointer]:
+      - strong [ref=f5e6]: UNDERTALE
+      - generic [ref=f5e7]: ENERGYCOLLECTION
+    - navigation "Navegação principal" [ref=f5e8]:
+      - button "Os 7 sabores" [ref=f5e9] [cursor=pointer]
+      - button "Como funciona" [ref=f5e10] [cursor=pointer]
+      - button "Avaliações" [ref=f5e11] [cursor=pointer]
+      - button "FAQ" [ref=f5e12] [cursor=pointer]
+    - button "Abrir sacola com 0 item" [ref=f5e13] [cursor=pointer]:
+      - generic [ref=f5e14]: Sacola
+      - generic [ref=f5e15]: "0"
+  - main [ref=f5e16]:
+    - generic [ref=f5e17]:
+      - generic [ref=f5e18]:
+        - paragraph [ref=f5e19]: BEBIDAS ENERGÉTICAS INSPIRADAS EM UNDERTALE
+        - heading "SETE ALMAS. QUAL É A SUA?" [level=1] [ref=f5e20]: SETE ALMAS.QUAL É A SUA?
+        - paragraph [ref=f5e21]: Experimente o sabor da sua alma. Sete personalidades em uma coleção feita para entrar no seu universo.
+        - button "Conhecer os 7 sabores ↗" [ref=f5e22] [cursor=pointer]:
+          - text: Conhecer os 7 sabores
+          - generic [ref=f5e23]: ↗
+      - img "Coleção com sete latas Undertale Energy, cada uma com uma alma colorida" [ref=f5e24]
+      - generic [ref=f5e25]:
+        - generic [ref=f5e26]:
+          - generic [ref=f5e27]: ESCOLHA SUA ALMA
+          - generic [ref=f5e28]: 07 PERSONALIDADES / 01 COLEÇÃO
+        - generic [ref=f5e29]:
+          - generic [ref=f5e30]: Determination
+          - generic [ref=f5e31]: Patience
+          - generic [ref=f5e32]: Integrity
+          - generic [ref=f5e33]: Kindness
+          - generic [ref=f5e34]: Justice
+          - generic [ref=f5e35]: Bravery
+          - generic [ref=f5e36]: Perseverance
+    - region "Sua próxima escolha tem sabor." [ref=f5e37]:
+      - generic [ref=f5e38]:
+        - generic [ref=f5e39]:
+          - generic [ref=f5e40]:
+            - generic [ref=f5e41]: "*"
+            - paragraph [ref=f5e42]: 01 / ESCOLHA SUA ALMA
+          - heading "Sua próxima escolha tem sabor." [level=2] [ref=f5e43]
+        - generic [ref=f5e44]: COLEÇÃO COMPLETA [07]
+      - generic [ref=f5e45]:
+        - paragraph [ref=f5e46]: "Preços ilustrativos: R$ 14,90 por unidade. Valores e disponibilidade a confirmar."
+        - text: Sabores sugeridos pelas frutas das imagens; não representam especificações confirmadas da formulação.
+      - generic [ref=f5e47]:
+        - article [ref=f5e48]:
+          - img "Lata Determination, sabor Cereja" [ref=f5e50]
+          - generic [ref=f5e52]:
+            - generic [ref=f5e53]: DETERMINAÇÃO
+            - generic [ref=f5e55]:
+              - generic [ref=f5e56]:
+                - heading "Determination" [level=3] [ref=f5e57]
+                - paragraph [ref=f5e58]: Cereja · sabor sugerido
+              - generic [ref=f5e59]:
+                - button "Favoritar Determination" [ref=f5e60] [cursor=pointer]
+                - generic [ref=f5e63]: 1 alma gostou desse produto
+            - generic [ref=f5e64]:
+              - strong [ref=f5e65]: R$ 14,90
+              - generic [ref=f5e66]: / lata
+            - button "Escolher esta alma +" [ref=f5e67] [cursor=pointer]:
+              - generic [ref=f5e68]: Escolher esta alma
+              - generic [ref=f5e69]: +
+        - article [ref=f5e70]:
+          - img "Lata Patience, sabor Ameixa" [ref=f5e72]
+          - generic [ref=f5e74]:
+            - generic [ref=f5e75]: PACIÊNCIA
+            - generic [ref=f5e77]:
+              - generic [ref=f5e78]:
+                - heading "Patience" [level=3] [ref=f5e79]
+                - paragraph [ref=f5e80]: Ameixa · sabor sugerido
+              - generic [ref=f5e81]:
+                - button "Remover Patience dos favoritos" [pressed] [ref=f5e82] [cursor=pointer]
+                - generic [ref=f5e85]: 88 almas gostaram desse produto
+            - generic [ref=f5e86]:
+              - strong [ref=f5e87]: R$ 14,90
+              - generic [ref=f5e88]: / lata
+            - button "Escolher esta alma +" [ref=f5e89] [cursor=pointer]:
+              - generic [ref=f5e90]: Escolher esta alma
+              - generic [ref=f5e91]: +
+        - article [ref=f5e92]:
+          - img "Lata Integrity, sabor Mirtilo" [ref=f5e94]
+          - generic [ref=f5e96]:
+            - generic [ref=f5e97]: INTEGRIDADE
+            - generic [ref=f5e99]:
+              - generic [ref=f5e100]:
+                - heading "Integrity" [level=3] [ref=f5e101]
+                - paragraph [ref=f5e102]: Mirtilo · sabor sugerido
+              - generic [ref=f5e103]:
+                - button "Favoritar Integrity" [ref=f5e104] [cursor=pointer]
+                - generic [ref=f5e107]: 73 almas gostaram desse produto
+            - generic [ref=f5e108]:
+              - strong [ref=f5e109]: R$ 14,90
+              - generic [ref=f5e110]: / lata
+            - button "Escolher esta alma +" [ref=f5e111] [cursor=pointer]:
+              - generic [ref=f5e112]: Escolher esta alma
+              - generic [ref=f5e113]: +
+        - article [ref=f5e114]:
+          - img "Lata Kindness, sabor Kiwi" [ref=f5e116]
+          - generic [ref=f5e118]:
+            - generic [ref=f5e119]: BONDADE
+            - generic [ref=f5e121]:
+              - generic [ref=f5e122]:
+                - heading "Kindness" [level=3] [ref=f5e123]
+                - paragraph [ref=f5e124]: Kiwi · sabor sugerido
+              - generic [ref=f5e125]:
+                - button "Favoritar Kindness" [ref=f5e126] [cursor=pointer]
+                - generic [ref=f5e129]: 96 almas gostaram desse produto
+            - generic [ref=f5e130]:
+              - strong [ref=f5e131]: R$ 14,90
+              - generic [ref=f5e132]: / lata
+            - button "Escolher esta alma +" [ref=f5e133] [cursor=pointer]:
+              - generic [ref=f5e134]: Escolher esta alma
+              - generic [ref=f5e135]: +
+        - article [ref=f5e136]:
+          - img "Lata Justice, sabor Limão" [ref=f5e138]
+          - generic [ref=f5e140]:
+            - generic [ref=f5e141]: JUSTIÇA
+            - generic [ref=f5e143]:
+              - generic [ref=f5e144]:
+                - heading "Justice" [level=3] [ref=f5e145]
+                - paragraph [ref=f5e146]: Limão · sabor sugerido
+              - generic [ref=f5e147]:
+                - button "Favoritar Justice" [ref=f5e148] [cursor=pointer]
+                - generic [ref=f5e151]: 64 almas gostaram desse produto
+            - generic [ref=f5e152]:
+              - strong [ref=f5e153]: R$ 14,90
+              - generic [ref=f5e154]: / lata
+            - button "Escolher esta alma +" [ref=f5e155] [cursor=pointer]:
+              - generic [ref=f5e156]: Escolher esta alma
+              - generic [ref=f5e157]: +
+        - article [ref=f5e158]:
+          - img "Lata Bravery, sabor Laranja" [ref=f5e160]
+          - generic [ref=f5e162]:
+            - generic [ref=f5e163]: BRAVURA
+            - generic [ref=f5e165]:
+              - generic [ref=f5e166]:
+                - heading "Bravery" [level=3] [ref=f5e167]
+                - paragraph [ref=f5e168]: Laranja · sabor sugerido
+              - generic [ref=f5e169]:
+                - button "Favoritar Bravery" [ref=f5e170] [cursor=pointer]
+                - generic [ref=f5e173]: 58 almas gostaram desse produto
+            - generic [ref=f5e174]:
+              - strong [ref=f5e175]: R$ 14,90
+              - generic [ref=f5e176]: / lata
+            - button "Escolher esta alma +" [ref=f5e177] [cursor=pointer]:
+              - generic [ref=f5e178]: Escolher esta alma
+              - generic [ref=f5e179]: +
+        - article [ref=f5e180]:
+          - img "Lata Perseverance, sabor Uva" [ref=f5e182]
+          - generic [ref=f5e184]:
+            - generic [ref=f5e185]: PERSEVERANÇA
+            - generic [ref=f5e187]:
+              - generic [ref=f5e188]:
+                - heading "Perseverance" [level=3] [ref=f5e189]
+                - paragraph [ref=f5e190]: Uva · sabor sugerido
+              - generic [ref=f5e191]:
+                - button "Favoritar Perseverance" [ref=f5e192] [cursor=pointer]
+                - generic [ref=f5e195]: 41 almas gostaram desse produto
+            - generic [ref=f5e196]:
+              - strong [ref=f5e197]: R$ 14,90
+              - generic [ref=f5e198]: / lata
+            - button "Escolher esta alma +" [ref=f5e199] [cursor=pointer]:
+              - generic [ref=f5e200]: Escolher esta alma
+              - generic [ref=f5e201]: +
+        - complementary [ref=f5e202]:
+          - heading "Não existe a escolha errada." [level=3] [ref=f5e203]: Não existea escolhaerrada.
+          - paragraph [ref=f5e204]: Só a alma que combina com o seu próximo capítulo.
+          - generic [ref=f5e205]: STAY DETERMINED_
+    - region "O próximo power-up é seu." [ref=f5e206]:
+      - generic [ref=f5e207]:
+        - generic [ref=f5e208]:
+          - generic [ref=f5e209]:
+            - generic [ref=f5e210]: "*"
+            - paragraph [ref=f5e211]: 02 / O QUE TORNA A COLEÇÃO ÚNICA
+          - heading "O próximo power-up é seu." [level=2] [ref=f5e212]
+        - generic [ref=f5e213]: ENERGIA PARA A SUA JORNADA
+      - generic [ref=f5e214]:
+        - article [ref=f5e215]:
+          - text: "[ + ]"
+          - heading "Benefício do produto" [level=3] [ref=f5e216]
+          - paragraph [ref=f5e217]: Uma edição colecionável com identidade visual inspirada nas sete almas.
+        - article [ref=f5e218]:
+          - text: "[ + ]"
+          - heading "Diferencial da coleção" [level=3] [ref=f5e219]
+          - paragraph [ref=f5e220]: Sete personalidades, cores e sabores sugeridos para encontrar o seu match.
+        - article [ref=f5e221]:
+          - text: "[ + ]"
+          - heading "Detalhe da experiência" [level=3] [ref=f5e222]
+          - paragraph [ref=f5e223]: Do primeiro select ao último gole, cada lata carrega uma história própria.
+    - region "Sua jornada começa na escolha." [ref=f5e224]:
+      - generic [ref=f5e225]:
+        - generic [ref=f5e226]: "*"
+        - paragraph [ref=f5e227]: 03 / DO SELECT AO START
+      - heading "Sua jornada começa na escolha." [level=2] [ref=f5e228]
+      - generic [ref=f5e229]:
+        - article [ref=f5e230]:
+          - generic [ref=f5e231]:
+            - generic [ref=f5e232]: "01"
+            - generic [ref=f5e233]: →
+          - heading "Encontre sua alma" [level=3] [ref=f5e234]
+          - paragraph [ref=f5e235]: Explore as sete versões e escolha a personalidade e o sabor sugerido que mais combinam com você.
+        - article [ref=f5e236]:
+          - generic [ref=f5e237]:
+            - generic [ref=f5e238]: "02"
+            - generic [ref=f5e239]: →
+          - heading "Monte sua seleção" [level=3] [ref=f5e240]
+          - paragraph [ref=f5e241]: Escolha a unidade que deseja levar e revise o produto na sua sacola.
+        - article [ref=f5e242]:
+          - generic [ref=f5e243]: "03"
+          - heading "Confira e finalize" [level=3] [ref=f5e245]
+          - paragraph [ref=f5e246]: Confirme preço, disponibilidade e condições antes de concluir sua jornada.
+    - region "Quem joga junto, conta." [ref=f5e247]:
+      - generic [ref=f5e248]:
+        - generic [ref=f5e249]:
+          - generic [ref=f5e250]:
+            - generic [ref=f5e251]: "*"
+            - paragraph [ref=f5e252]: 04 / VOZES DO UNDERGROUND
+          - heading "Quem joga junto, conta." [level=2] [ref=f5e253]
+        - generic [ref=f5e254]: EXEMPLOS FICTÍCIOS DE AVALIAÇÕES
+      - generic [ref=f5e255]:
+        - article [ref=f5e256]:
+          - blockquote [ref=f5e257]: “A lata de Determination virou parte do meu setup. A arte tem exatamente a vibe que eu queria.”
+          - generic [ref=f5e258]:
+            - generic [ref=f5e259]: MR
+            - generic [ref=f5e260]:
+              - strong [ref=f5e261]: Marina R.
+              - generic [ref=f5e262]: PLAYER / DETERMINATION
+        - article [ref=f5e263]:
+          - blockquote [ref=f5e264]: “Escolhi Patience pelo coração ciano. O mais difícil foi decidir qual seria a próxima da coleção.”
+          - generic [ref=f5e265]:
+            - generic [ref=f5e266]: LM
+            - generic [ref=f5e267]:
+              - strong [ref=f5e268]: Lucas M.
+              - generic [ref=f5e269]: PLAYER / PATIENCE
+        - article [ref=f5e270]:
+          - blockquote [ref=f5e271]: “Sou do time Perseverance. O coração roxo e os detalhes da embalagem ganharam meu lado colecionadora.”
+          - generic [ref=f5e272]:
+            - generic [ref=f5e273]: BS
+            - generic [ref=f5e274]:
+              - strong [ref=f5e275]: Bia S.
+              - generic [ref=f5e276]: PLAYER / PERSEVERANCE
+      - paragraph [ref=f5e277]: Depoimentos criados para demonstrar esta seção. Não representam compras ou experiências reais.
+    - region "Alguma dúvida no caminho?" [ref=f5e278]:
+      - generic [ref=f5e279]:
+        - generic [ref=f5e280]:
+          - generic [ref=f5e281]: "*"
+          - paragraph [ref=f5e282]: 05 / ANTES DO START
+        - heading "Alguma dúvida no caminho?" [level=2] [ref=f5e283]: Alguma dúvidano caminho?
+        - paragraph [ref=f5e284]: Um checkpoint com o que você precisa saber antes de escolher sua alma.
+        - text: INFORMAÇÕES COMERCIAIS A CONFIRMAR
+      - generic [ref=f5e285]:
+        - article [ref=f5e286]:
+          - button "Quais são os sabores da coleção? −" [expanded] [ref=f5e287] [cursor=pointer]:
+            - generic [ref=f5e288]: Quais são os sabores da coleção?
+            - generic [ref=f5e289]: −
+          - paragraph [ref=f5e290]: As imagens sugerem cereja, ameixa, mirtilo, kiwi, limão, laranja e uva. Os sabores e a formulação final ainda precisam ser confirmados.
+        - article [ref=f5e291]:
+          - button "Qual é o preço de cada bebida? +" [ref=f5e292] [cursor=pointer]:
+            - generic [ref=f5e293]: Qual é o preço de cada bebida?
+            - generic [ref=f5e294]: +
+        - article [ref=f5e295]:
+          - button "Posso escolher mais de uma alma? +" [ref=f5e296] [cursor=pointer]:
+            - generic [ref=f5e297]: Posso escolher mais de uma alma?
+            - generic [ref=f5e298]: +
+        - article [ref=f5e299]:
+          - button "Qual é a composição? Contém cafeína ou açúcar? +" [ref=f5e300] [cursor=pointer]:
+            - generic [ref=f5e301]: Qual é a composição? Contém cafeína ou açúcar?
+            - generic [ref=f5e302]: +
+        - article [ref=f5e303]:
+          - button "Como funcionam entrega, frete e trocas? +" [ref=f5e304] [cursor=pointer]:
+            - generic [ref=f5e305]: Como funcionam entrega, frete e trocas?
+            - generic [ref=f5e306]: +
+    - generic [ref=f5e307]:
+      - heading "Toda jornada tem uma escolha." [level=2] [ref=f5e308]
+      - paragraph [ref=f5e309]: A sua começa com um coração. Encontre a versão que é a sua cara.
+      - button "Escolher minha alma ↗" [ref=f5e310] [cursor=pointer]:
+        - text: Escolher minha alma
+        - generic [ref=f5e311]: ↗
+  - contentinfo [ref=f5e312]:
+    - generic [ref=f5e313]:
+      - generic [ref=f5e314]:
+        - strong [ref=f5e316]: UNDERTALE ENERGY
+        - navigation "Atalhos do rodapé" [ref=f5e317]:
+          - button "Os 7 sabores" [ref=f5e318] [cursor=pointer]
+          - button "Como funciona" [ref=f5e319] [cursor=pointer]
+          - button "Avaliações" [ref=f5e320] [cursor=pointer]
+          - button "FAQ" [ref=f5e321] [cursor=pointer]
+      - generic [ref=f5e322]:
+        - generic [ref=f5e323]:
+          - paragraph [ref=f5e324]: Conceito de coleção inspirado em Undertale. Sem alegação de vínculo ou licenciamento oficial.
+          - paragraph [ref=f5e325]: Preços ilustrativos e avaliações fictícias. Sabores, composição e condições comerciais a confirmar.
+          - paragraph [ref=f5e326]: Créditos de idealização do produto à Jakub Pawlowski.
+        - generic [ref=f5e327]: STAY DETERMINED_
