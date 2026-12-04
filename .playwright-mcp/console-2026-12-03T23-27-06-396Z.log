@@ -1,0 +1,2 @@
+[    1042ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8443/node_modules/.vite/deps/react-dom_client.js?v=a56c6559:15804
+[   64520ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:8443/@vite/client:1083
